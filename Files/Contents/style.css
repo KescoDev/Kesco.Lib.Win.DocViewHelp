@@ -1,0 +1,118 @@
+/* общий стиль */
+body
+ {
+	background-color:#efefef;
+	overflow:auto;
+	font-size: 8pt; 
+	font-family: Verdana;
+ }
+.BlackA A		
+{
+	color:blue;
+	text-decoration: none;
+}
+.BlackA A:hover
+{
+	color:blue;
+	text-decoration: none;
+}
+
+.BlackA A:active
+{
+	color:blue;
+	background-color:Gainsboro;
+	text-decoration: none;
+}
+
+H3
+{
+	font-weight: bold;
+	font-size: 10pt; 
+	margin: 0px;
+}
+TABLE
+{
+	background-color:#efefef;
+	overflow:auto;
+	font-size: 8pt; 
+	font-family: Verdana;
+}
+.BlackA A		
+{
+	color:blue;
+	text-decoration: none;
+}
+.BlackA A:hover
+{
+	color:blue;
+	text-decoration: none;
+}
+
+.BlackA A:active
+{
+	color:blue;
+	background-color:Gainsboro;
+	text-decoration: none;
+}
+
+H3
+{
+	font-weight: bold;
+	font-size: 10pt; 
+	margin: 0px;
+}
+
+  /* Дерево многоуровневое
+  -------------------------------- */
+  #multi-derevo {
+   /*width: 300px; /* блок под дерево */
+   /*border: solid; /* границы блока */
+   /*border-color: silver gray gray silver;
+   /*border-width: 2px;*/
+   /*padding: 0 0 1em 0; /* нижний отступ */
+   /*font-size: 1.3em;*/
+  }
+   span { /* обертка пункта */
+     text-decoration: none;
+     display: block; /* растянем до правого края блока */
+     margin: 0 0 0 1.2em;      
+     background-color: transparent;
+     border: solid silver; /* цвет линий */  
+     border-width: 0 0 1px 1px; /* границы: низ и лево */
+   }
+    span a {/* тест элемента дерева */
+      display: block; 
+      position: relative;
+      top: .95em; /* смещаем узел на середину линии */
+      background-color: #efefef; /* закраска в цвет фона обязательна иначе будет видно линию */
+      margin: 0 0 .2em .7em; /* делаем промежуток между узлами, отодвигаем левее  */
+      padding: 0 0.3em; /* небольшой отступ от линии */
+     }
+    h4 {/* заголовок дерева */
+     font-size: 1em;
+     font-weight: bold;
+     margin: 0;
+     padding: 0 .25em;
+     border-bottom: 1px solid silver;
+    }
+   h4 a {
+     display: block;
+   }
+   .marker { /* маркер раскрытия списка в закрытом состоянии */
+     border-color: transparent transparent transparent gray;
+     border-style: solid; 
+     border-width: .25em 0 .25em .5em;  
+     margin: .35em .25em 0 0; 
+     float: left; 
+     width: 0px; 
+     height: 0px; 
+     line-height: 0px;
+   }
+   .marker.open {/* маркер раскрытия списка в открытом состоянии */
+     border-color: gray transparent transparent transparent;
+     border-width: .5em .25em 0 .25em;  
+   }
+  /* IE 6 Fixup */
+  * html #multi-derevo * { height: 1%;}
+  * html .marker { border-style: dotted dotted dotted solid; }
+  * html .marker.open { border-style: solid dotted dotted dotted; }

@@ -1,0 +1,189 @@
+<!DOCTYPE HTML PUBLIC "-//IETF//DTD HTML//EN">
+<HTML>
+<HEAD>
+<meta name="GENERATOR" content="Microsoft&reg; HTML Help Workshop 4.1">
+<!-- Sitemap 1.0 -->
+</HEAD><BODY>
+<UL>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="DocPrintDialog">
+		<param name="Local" value="Files\Contents\_PageChange.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="PrintEFormSelectDialog">
+		<param name="Local" value="Files\Contents\_PageChange.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="PropertiesScanDialog">
+		<param name="Local" value="Files\Contents\_PageChange.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="SettingsLinkShowDialog">
+		<param name="Local" value="Files\Contents\_PageChange.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="&Acirc;&agrave;&eth;&egrave;&agrave;&iacute;&ograve; &ntilde;&icirc;&otilde;&eth;&agrave;&iacute;&aring;&iacute;&egrave;&yuml; &ouml;&acirc;&aring;&ograve;&iacute;&icirc;&atilde;&icirc; &egrave;&ccedil;&icirc;&aacute;&eth;&agrave;&aelig;&aring;&iacute;&egrave;&yuml;">
+		<param name="Name" value="Вариант сохранения цветного изображения">
+		<param name="Local" value="Files\Contents\ColorCompresionDilog.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="&Acirc;&ucirc;&aacute;&icirc;&eth; &auml;&icirc;&ecirc;&oacute;&igrave;&aring;&iacute;&ograve;&agrave; &iuml;&eth;&egrave; &iacute;&agrave;&eacute;&auml;&aring;&iacute;&iacute;&ucirc;&otilde; &iuml;&icirc;&otilde;&icirc;&aelig;&egrave;&otilde;">
+		<param name="Name" value="Выбор документа при найденных похожих">
+		<param name="Local" value="Files\Contents\SelectDocDialog.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="&Acirc;&ucirc;&aacute;&icirc;&eth; &auml;&icirc;&ecirc;&oacute;&igrave;&aring;&iacute;&ograve;&agrave; &iuml;&eth;&egrave; &iuml;&icirc;&egrave;&ntilde;&ecirc;&aring;">
+		<param name="Name" value="Выбор документа при поиске">
+		<param name="Local" value="Files\Contents\SelectDocUniversalDialog.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="&Acirc;&ucirc;&aacute;&icirc;&eth; &ecirc;&icirc;&iacute;&ograve;&agrave;&ecirc;&ograve;&agrave;">
+		<param name="Name" value="Выбор контакта">
+		<param name="Local" value="Files\Contents\PersonContactDialog.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="&Acirc;&ucirc;&aacute;&icirc;&eth; &ograve;&egrave;&iuml;&agrave; &auml;&icirc;&ecirc;&oacute;&igrave;&aring;&iacute;&ograve;&agrave;">
+		<param name="Name" value="Выбор типа документа">
+		<param name="Local" value="Files\Contents\SelectTypeDialog.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="&Auml;&icirc;&aacute;&agrave;&acirc;&euml;&aring;&iacute;&egrave;&aring; &egrave;&ccedil;&icirc;&aacute;&eth;&agrave;&aelig;&aring;&iacute;&egrave;&yuml;">
+		<param name="Name" value="Добавление изображения">
+		<param name="Local" value="Files\Contents\NewImageAddDialog.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="&Auml;&icirc;&aacute;&agrave;&acirc;&euml;&aring;&iacute;&egrave;&aring; &ntilde;&ograve;&eth;&agrave;&iacute;&egrave;&ouml;&ucirc;">
+		<param name="Name" value="Добавление страницы">
+		<param name="Local" value="Files\Contents\NewPageAddDialog.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="&Auml;&icirc;&ecirc;&oacute;&igrave;&aring;&iacute;&ograve; &egrave;&ccedil; &icirc;&ocirc;&egrave;&ntilde;&agrave;">
+		<param name="Name" value="Документ из офиса">
+		<param name="Local" value="Files\Contents\SendFaxDialog.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="&Ecirc;&icirc;&euml;&icirc;&iacute;&ecirc;&egrave;">
+		<param name="Name" value="Колонки">
+		<param name="Local" value="Files\Contents\SettingsColumnsDialog.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="&Igrave;&aring;&iacute;&thorn;">
+		<param name="Name" value="Меню">
+		<param name="Local" value="Files\Contents\Menu.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="&Iacute;&agrave;&ntilde;&ograve;&eth;&icirc;&eacute;&ecirc;&agrave; &iuml;&aring;&divide;&agrave;&ograve;&egrave;">
+		<param name="Name" value="Настройки печати">
+		<param name="Local" value="Files\Contents\DocPrintDialog.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="&Icirc;&ograve;&icirc;&aacute;&eth;&agrave;&aelig;&aring;&iacute;&egrave;&aring; &ntilde;&icirc;&icirc;&aacute;&ugrave;&aring;&iacute;&egrave;&eacute;">
+		<param name="Name" value="Отбражение сообщений">
+		<param name="Local" value="Files\Contents\SettingsDocumentLoadDialog.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="&Icirc;&ograve;&icirc;&aacute;&eth;&agrave;&aelig;&aring;&iacute;&egrave;&aring; &ocirc;&agrave;&ecirc;&ntilde;&icirc;&acirc;">
+		<param name="Name" value="Отбражение факсов">
+		<param name="Local" value="Files\Contents\SettingsFaxesDisplayDialog.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="&Icirc;&ograve;&icirc;&aacute;&eth;&agrave;&aelig;&aring;&iacute;&egrave;&aring; &ntilde;&acirc;&yuml;&ccedil;&aring;&eacute;">
+		<param name="Name" value="Отображение связей">
+		<param name="Local" value="Files\Contents\MenuList.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="&Ecirc;&eth;&egrave;&ograve;&aring;&eth;&egrave;&egrave; &iuml;&icirc;&egrave;&ntilde;&ecirc;&agrave; &iuml;&icirc; &ntilde;&oacute;&igrave;&igrave;&aring;">
+		<param name="Name" value="Критерии поиска по сумме">
+		<param name="Local" value="Files\Contents\OptionsDialogSum.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="&Ecirc;&eth;&egrave;&ograve;&aring;&eth;&egrave;&egrave; &iuml;&icirc;&egrave;&ntilde;&ecirc;&agrave; &iuml;&icirc; &icirc;&iuml;&egrave;&ntilde;&agrave;&iacute;&egrave;&thorn;">
+		<param name="Name" value="Критерии поиска по описанию">
+		<param name="Local" value="Files\Contents\OptionsDialogDescr.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="&Ecirc;&eth;&egrave;&ograve;&aring;&eth;&egrave;&egrave; &iuml;&icirc;&egrave;&ntilde;&ecirc;&agrave; &iuml;&icirc; &auml;&agrave;&ograve;&aring;">
+		<param name="Name" value="Критерии поиска по дате">
+		<param name="Local" value="Files\Contents\OptionsDialogDate.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="&Ecirc;&eth;&egrave;&ograve;&aring;&eth;&egrave;&egrave; &iuml;&icirc;&egrave;&ntilde;&ecirc;&agrave; &iuml;&icirc; &otilde;&eth;&agrave;&iacute;&egrave;&euml;&egrave;&ugrave;&oacute;">
+		<param name="Name" value="Критерии поиска по хранилищу">
+		<param name="Local" value="Files\Contents\OptionsDialogStore.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="&Iuml;&aring;&divide;&agrave;&ograve;&uuml;">
+		<param name="Name" value="Все документы папки на печать">
+		<param name="Local" value="Files\Contents\PrintAllDialog.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="&Iuml;&icirc;&egrave;&ntilde;&ecirc; &auml;&icirc;&ecirc;&oacute;&igrave;&aring;&iacute;&ograve;&agrave;">
+		<param name="Name" value="Поиск документа">
+		<param name="Local" value="Files\Contents\OptionsDialog.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="&Iuml;&icirc;&egrave;&ntilde;&ecirc; &auml;&icirc;&ecirc;&oacute;&igrave;&aring;&iacute;&ograve;&agrave;">
+		<param name="Name" value="Поиск документа">
+		<param name="Local" value="Files\Contents\OptionsDialog.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="&Iuml;&icirc;&eth;&yuml;&auml;&icirc;&ecirc; &atilde;&eth;&oacute;&iuml;&iuml;&egrave;&eth;&icirc;&acirc;&ecirc;&egrave;">
+		<param name="Name" value="Порядок группировки">
+		<param name="Local" value="Files\Contents\SettingsGroupOrderDialog.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="&Ntilde;&acirc;&icirc;&eacute;&ntilde;&ograve;&acirc;&agrave; &auml;&icirc;&ecirc;&oacute;&igrave;&aring;&iacute;&ograve;&agrave;">
+		<param name="Name" value="Свойства документа">
+		<param name="Local" value="Files\Contents\PropertiesDocDialog.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="&Ntilde;&acirc;&icirc;&eacute;&ntilde;&ograve;&acirc;&agrave; &egrave;&ccedil;&icirc;&aacute;&eth;&agrave;&aelig;&aring;&iacute;&egrave;&yuml;">
+		<param name="Name" value="Свойства изображения">
+		<param name="Local" value="Files\Contents\PropertiesDocImageDialog.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="&Ntilde;&icirc;&icirc;&aacute;&ugrave;&aring;&iacute;&egrave;&aring; &ntilde;&icirc;&ograve;&eth;&oacute;&auml;&iacute;&egrave;&ecirc;&oacute;">
+		<param name="Name" value="Сообщение сотруднику">
+		<param name="Local" value="Files\Contents\SendMessageDialog.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="&Ntilde;&icirc;&icirc;&aacute;&ugrave;&aring;&iacute;&egrave;&yuml; &egrave; &iuml;&icirc;&auml;&ograve;&acirc;&aring;&eth;&aelig;&auml;&aring;&iacute;&egrave;&yuml;">
+		<param name="Name" value="Сообщения и подтверждения">
+		<param name="Local" value="Files\Contents\SettingsMessagesAndConfirmsDialog.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="&Ntilde;&icirc;&otilde;&eth;&agrave;&iacute;&aring;&iacute;&egrave;&aring; &auml;&icirc;&ecirc;&oacute;&igrave;&aring;&iacute;&ograve;&agrave; &acirc; &agrave;&eth;&otilde;&egrave;&acirc;">
+		<param name="Name" value="Сохранение документа в архив">
+		<param name="Local" value="Files\Contents\AddDBDoc.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="&Ntilde;&icirc;&otilde;&eth;&agrave;&iacute;&aring;&iacute;&egrave;&aring; &egrave;&ccedil;&igrave;&aring;&iacute;&aring;&iacute;&egrave;&eacute;">
+		<param name="Name" value="Сохранение изменений">
+		<param name="Local" value="Files\Contents\SaveChangesDialog.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="&Ntilde;&icirc;&otilde;&eth;&agrave;&iacute;&aring;&iacute;&egrave;&aring; &egrave;&ccedil;&icirc;&aacute;&eth;&agrave;&aelig;&aring;&iacute;&egrave;&yuml;">
+		<param name="Name" value="Сохранение изображения">
+		<param name="Local" value="Files\Contents\AddDBDocDialog.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="&Ntilde;&iuml;&egrave;&ntilde;&ecirc;&egrave; &eth;&agrave;&ntilde;&ntilde;&ucirc;&euml;&ecirc;&egrave;">
+		<param name="Name" value="Списки рассылки">
+		<param name="Local" value="Files\Contents\SettingsMailLists.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="&Oacute;&auml;&agrave;&euml;&aring;&iacute;&egrave;&aring; &divide;&agrave;&ntilde;&ograve;&egrave;">
+		<param name="Local" value="Files\Contents\_PageChange.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="&Ocirc;&egrave;&euml;&uuml;&ograve;&eth;">
+		<param name="Name" value="Фильтр">
+		<param name="Local" value="Files\Contents\SettingsDateFiltersDialog.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="&Oslash;&ograve;&agrave;&igrave;&iuml;&ucirc;">
+		<param name="Name" value="Штампы">
+		<param name="Local" value="Files\Contents\SelectStamp.htm">
+		</OBJECT>
+</UL>
+</BODY></HTML>

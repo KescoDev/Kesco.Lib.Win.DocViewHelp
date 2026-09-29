@@ -1,0 +1,70 @@
+[OPTIONS]
+Compatibility=1.1 or later
+Compiled file=DocViewHELP.chm
+Contents file=Contents.hhc
+Default topic=Files\default.htm
+Display compile progress=No
+Full text search stop list file=Files\Search.stp
+Full-text search=Yes
+Index file=Index.hhk
+Language=0x419 Русский (Россия)
+Title=Архив документов
+
+
+[FILES]
+Files\Contents\_PageChange.htm
+Files\Contents\Access.htm
+Files\Contents\AddDBDoc.htm
+Files\Contents\AddDBDocDialog.htm
+Files\Contents\ColorCompresionDilog.htm
+Files\Contents\CommonForms.htm
+Files\Contents\DocPrintDialog.htm
+Files\Contents\Document.htm
+Files\Contents\GoTo.htm
+Files\Contents\index.html
+Files\Contents\Link.htm
+Files\Contents\Menu.htm
+Files\Contents\MenuList.htm
+Files\Contents\NewImageAddDialog.htm
+Files\Contents\NewPageAddDialog.htm
+Files\Contents\Notes.htm
+Files\Contents\OptionsDialog.htm
+Files\Contents\OptionsDialogBuh.htm
+Files\Contents\OptionsDialogDate.htm
+Files\Contents\OptionsDialogDescr.htm
+Files\Contents\OptionsDialogDoc.htm
+Files\Contents\OptionsDialogElForm.htm
+Files\Contents\OptionsDialogFin.htm
+Files\Contents\OptionsDialogImg.htm
+Files\Contents\OptionsDialogLink.htm
+Files\Contents\OptionsDialogMsg.htm
+Files\Contents\OptionsDialogStore.htm
+Files\Contents\OptionsDialogSum.htm
+Files\Contents\PersonContactDialog.htm
+Files\Contents\PrintAllDialog.htm
+Files\Contents\PropertiesDocDialog.htm
+Files\Contents\PropertiesDocImageDialog.htm
+Files\Contents\SelectDocDialog.htm
+Files\Contents\SelectDocUniversalDialog.htm
+Files\Contents\SelectStamp.htm
+Files\Contents\SelectTypeDialog.htm
+Files\Contents\SendFaxDialog.htm
+Files\Contents\SendMessageDialog.htm
+Files\Contents\SendTo.htm
+Files\Contents\Settings.htm
+Files\Contents\SettingsColor.htm
+Files\Contents\SettingsColumnsDialog.htm
+Files\Contents\SettingsDateFiltersDialog.htm
+Files\Contents\SettingsDocumentLoadDialog.htm
+Files\Contents\SettingsFaxesDisplayDialog.htm
+Files\Contents\SettingsGroupOrderDialog.htm
+Files\Contents\SettingsMailLists.htm
+Files\Contents\SettingsMash.htm
+Files\Contents\SettingsMessagesAndConfirmsDialog.htm
+Files\Contents\SettingsScaner.htm
+Files\Contents\View.htm
+Files\default.htm
+Files\Contents\SaveChangesDialog.htm
+
+[INFOTYPES]
+
